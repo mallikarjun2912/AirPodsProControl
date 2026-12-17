@@ -1,4 +1,4 @@
-# AirPods Pro Control (Android 17 / Unrooted Pixel)
+# AirPods Pro Control (Android 17 or later / Unrooted Android 17+ Devices)
 
 Clean-room Kotlin + Jetpack Compose Android app that simulates the iOS AirPods Pro experience on unrooted **Android 17** (and Pixel Android 16 QPR3+) using Apple's reverse-engineered **AACP over Classic Bluetooth L2CAP (PSM `0x1001`)** and **Apple Continuity BLE (`0x004C`)**.
 
