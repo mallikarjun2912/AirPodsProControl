@@ -1,0 +1,2 @@
+-keep class org.lsposed.hiddenapibypass.** { *; }
+-keep class com.airpodspro.control.protocol.** { *; }

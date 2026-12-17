@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirPods Pro Control</string>
+    <string name="qs_tile_label">AirPods ANC</string>
+    <string name="notification_channel_name">AirPods Live Status</string>
+    <string name="notification_channel_desc">Maintains live AACP connection and shows AirPods Pro battery &amp; listening mode.</string>
+</resources>
